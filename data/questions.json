@@ -1,0 +1,182 @@
+[
+  {
+    "id": "demo-prelims-001",
+    "sourceType": "demo",
+    "exam": "UPSC CSE",
+    "stage": "Prelims",
+    "paper": "GS Paper I",
+    "year": 2025,
+    "topic": "Polity",
+    "subtopic": "Parliament",
+    "difficulty": "medium",
+    "question": "With reference to parliamentary control over public finance in India, consider the following statements.",
+    "statements": [
+      "No demand for a grant can be made except on the recommendation of the President.",
+      "The Rajya Sabha can reject a Money Bill passed by the Lok Sabha.",
+      "The Public Accounts Committee examines whether money was spent for the purpose authorized by Parliament."
+    ],
+    "options": [
+      "1 and 2 only",
+      "1 and 3 only",
+      "2 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answerIndex": 1,
+    "explanation": "Demands for grants need the President's recommendation, and the Public Accounts Committee examines appropriation and financial regularity. The Rajya Sabha may recommend amendments to a Money Bill, but cannot reject it.",
+    "tags": ["constitution", "finance", "parliament"]
+  },
+  {
+    "id": "demo-prelims-002",
+    "sourceType": "demo",
+    "exam": "UPSC CSE",
+    "stage": "Prelims",
+    "paper": "GS Paper I",
+    "year": 2025,
+    "topic": "Environment",
+    "subtopic": "Biodiversity",
+    "difficulty": "medium",
+    "question": "Which of the following is the best description of an ecological corridor?",
+    "statements": [],
+    "options": [
+      "A protected area reserved only for ex-situ conservation",
+      "A landscape link that allows movement of species between habitat patches",
+      "A zone where all human activity is legally prohibited",
+      "A database used to classify invasive species"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ecological corridors connect fragmented habitats and support gene flow, migration, and long-term species survival.",
+    "tags": ["biodiversity", "conservation", "habitat"]
+  },
+  {
+    "id": "demo-prelims-003",
+    "sourceType": "demo",
+    "exam": "UPSC CSE",
+    "stage": "Prelims",
+    "paper": "GS Paper I",
+    "year": 2025,
+    "topic": "Economy",
+    "subtopic": "Monetary Policy",
+    "difficulty": "hard",
+    "question": "If the central bank raises the cash reserve ratio, which effect is most likely in the short run?",
+    "statements": [],
+    "options": [
+      "Banks have more lendable resources and credit expands",
+      "Banks have fewer lendable resources and credit tightens",
+      "Government tax revenue automatically rises",
+      "The fiscal deficit directly falls"
+    ],
+    "answerIndex": 1,
+    "explanation": "A higher cash reserve ratio requires banks to keep a larger share of deposits with the central bank, reducing lendable resources and tightening liquidity.",
+    "tags": ["rbi", "liquidity", "banking"]
+  },
+  {
+    "id": "demo-prelims-004",
+    "sourceType": "demo",
+    "exam": "UPSC CSE",
+    "stage": "Prelims",
+    "paper": "GS Paper I",
+    "year": 2025,
+    "topic": "History",
+    "subtopic": "Modern India",
+    "difficulty": "easy",
+    "question": "The drain theory in colonial India is most closely associated with which leader?",
+    "statements": [],
+    "options": [
+      "Dadabhai Naoroji",
+      "Bal Gangadhar Tilak",
+      "Gopal Krishna Gokhale",
+      "Bipin Chandra Pal"
+    ],
+    "answerIndex": 0,
+    "explanation": "Dadabhai Naoroji developed the drain theory to explain the economic transfer of wealth from India to Britain under colonial rule.",
+    "tags": ["nationalism", "colonial economy"]
+  },
+  {
+    "id": "demo-prelims-005",
+    "sourceType": "demo",
+    "exam": "UPSC CSE",
+    "stage": "Prelims",
+    "paper": "GS Paper I",
+    "year": 2025,
+    "topic": "Geography",
+    "subtopic": "Climatology",
+    "difficulty": "medium",
+    "question": "A strong El Nino event generally has which likely implication for the Indian summer monsoon?",
+    "statements": [],
+    "options": [
+      "It always guarantees excess rainfall over India",
+      "It can increase the probability of weaker monsoon rainfall",
+      "It has no relationship with Indian rainfall variability",
+      "It directly causes western disturbances in winter"
+    ],
+    "answerIndex": 1,
+    "explanation": "El Nino is often associated with suppressed monsoon rainfall over India, though the relationship is probabilistic and affected by other ocean-atmosphere factors.",
+    "tags": ["monsoon", "enso", "climate"]
+  },
+  {
+    "id": "demo-prelims-006",
+    "sourceType": "demo",
+    "exam": "UPSC CSE",
+    "stage": "Prelims",
+    "paper": "GS Paper I",
+    "year": 2025,
+    "topic": "Science",
+    "subtopic": "Biotechnology",
+    "difficulty": "hard",
+    "question": "CRISPR-Cas systems are most directly used for which purpose in biotechnology?",
+    "statements": [],
+    "options": [
+      "Measuring atmospheric carbon concentration",
+      "Editing genetic sequences at targeted locations",
+      "Producing electricity from microbial fuel cells only",
+      "Detecting seismic waves in the ocean"
+    ],
+    "answerIndex": 1,
+    "explanation": "CRISPR-Cas systems can be programmed to target specific genetic sequences, making them important tools for genome editing and diagnostics.",
+    "tags": ["genome editing", "health", "technology"]
+  },
+  {
+    "id": "demo-prelims-007",
+    "sourceType": "demo",
+    "exam": "UPSC CSE",
+    "stage": "Prelims",
+    "paper": "GS Paper I",
+    "year": 2025,
+    "topic": "International Relations",
+    "subtopic": "Institutions",
+    "difficulty": "medium",
+    "question": "Which institution is responsible for settling disputes between member countries under the rules-based global trading system?",
+    "statements": [],
+    "options": [
+      "World Trade Organization",
+      "International Labour Organization",
+      "World Health Organization",
+      "International Court of Justice"
+    ],
+    "answerIndex": 0,
+    "explanation": "The World Trade Organization provides a framework for trade rules and includes a dispute settlement mechanism for member countries.",
+    "tags": ["wto", "trade", "global governance"]
+  },
+  {
+    "id": "demo-prelims-008",
+    "sourceType": "demo",
+    "exam": "UPSC CSE",
+    "stage": "Prelims",
+    "paper": "GS Paper I",
+    "year": 2025,
+    "topic": "Current Affairs",
+    "subtopic": "Governance",
+    "difficulty": "medium",
+    "question": "In public policy, outcome budgeting mainly helps governments to do which of the following?",
+    "statements": [],
+    "options": [
+      "Replace all audits with private certification",
+      "Link financial allocations with measurable results",
+      "Remove legislative scrutiny over expenditure",
+      "Convert revenue expenditure into capital expenditure"
+    ],
+    "answerIndex": 1,
+    "explanation": "Outcome budgeting connects outlays with outputs and outcomes, helping evaluate whether public spending produces intended results.",
+    "tags": ["governance", "budget", "accountability"]
+  }
+]

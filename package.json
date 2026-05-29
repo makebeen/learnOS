@@ -1,0 +1,14 @@
+{
+  "name": "learnos-upsc-os",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "fetch:upsc-papers": "node scripts/fetch-upsc-papers.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

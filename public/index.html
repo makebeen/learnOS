@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>learnOS UPSC</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div>
+        <p class="eyebrow">learnOS</p>
+        <h1>UPSC Operating System</h1>
+      </div>
+      <nav>
+        <a href="#practice">Practice</a>
+        <a href="#analytics">Analytics</a>
+        <a href="#mentor">AI Mentor</a>
+      </nav>
+      <div class="source-note">
+        <span>Data layer</span>
+        <strong>Demo PYQs now. Official UPSC PDF fetcher included.</strong>
+      </div>
+    </aside>
+
+    <main>
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Prelims MVP</p>
+          <h2>Decide what to revise, what to skip, and where you are leaking marks.</h2>
+        </div>
+        <button id="mentorButton" type="button">Ask AI Mentor</button>
+      </section>
+
+      <section id="practice" class="toolbar" aria-label="Question filters">
+        <label>
+          Topic
+          <select id="topicFilter"></select>
+        </label>
+        <label>
+          Difficulty
+          <select id="difficultyFilter"></select>
+        </label>
+        <label>
+          Search
+          <input id="searchInput" type="search" placeholder="polity, monsoon, rbi">
+        </label>
+        <button id="resetButton" type="button">Reset</button>
+      </section>
+
+      <section class="workspace">
+        <div class="question-list" id="questionList"></div>
+        <aside class="insights">
+          <section id="analytics" class="panel">
+            <p class="eyebrow">Attempt Analytics</p>
+            <div class="score">
+              <strong id="scoreValue">0%</strong>
+              <span id="scoreMeta">No attempt yet</span>
+            </div>
+            <div id="topicBreakdown" class="breakdown"></div>
+          </section>
+
+          <section id="mentor" class="panel">
+            <p class="eyebrow">AI Mentor</p>
+            <pre id="mentorOutput">Attempt a few questions, then ask for a plan.</pre>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
