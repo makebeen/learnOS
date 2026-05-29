@@ -1,12 +1,16 @@
 {
   "name": "learnos-upsc-os",
-  "version": "0.1.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "fetch:upsc-papers": "node scripts/fetch-upsc-papers.mjs"
+    "fetch:upsc-papers": "node scripts/fetch-upsc-papers.mjs",
+    "upsc:discover": "node scripts/upsc-pipeline.mjs discover",
+    "upsc:download": "node scripts/upsc-pipeline.mjs download",
+    "upsc:extract": "node scripts/upsc-pipeline.mjs extract",
+    "upsc:pipeline": "node scripts/upsc-pipeline.mjs pipeline"
   },
   "engines": {
     "node": ">=20"

@@ -1,6 +1,6 @@
 # learnOS UPSC OS
 
-First MVP for an AI-powered UPSC operating system: practice questions, weak-area analytics, and an AI mentor layer that works with free/local options before paid APIs.
+v1.0.1 MVP for an AI-powered UPSC operating system: practice questions, weak-area analytics, a mentor layer, and the beginning of an official UPSC PYQ data pipeline.
 
 ## Run
 
@@ -31,15 +31,21 @@ OPENROUTER_API_KEY=your_key npm run dev
 
 `data/questions.json` currently contains demo UPSC-style questions so the product can run immediately.
 
-To fetch official UPSC Civil Services Preliminary question-paper PDFs into `data/raw/upsc-prelims`, run:
+The v1.0.1 data foundation targets official UPSC Civil Services Preliminary papers:
 
 ```bash
-npm run fetch:upsc-papers
+npm run upsc:discover
+npm run upsc:download
+npm run upsc:extract
 ```
 
-Source: the official UPSC previous question papers page at `https://upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=civil+services+%28Preliminary%29`.
+Source: official UPSC pages, including `https://www.upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=civil+services+%28Preliminary%29`.
 
-The fetcher stores PDFs and a manifest. The next data step is a parser/review workflow that converts the PDFs into this schema:
+The pipeline stores raw PDFs under `data/raw/upsc-prelims`, which is ignored by git, and writes extracted questions to `data/upsc/questions.json` when PDF text is available. Scanned image PDFs are marked in `data/upsc/extraction-report.json` as `needs_ocr`.
+
+Current v1.0.1 discovery found 27 official Civil Services Preliminary PDFs covering 2014-2026. The pipeline still searches from 2000 onward, but UPSC's reachable official archive pages did not expose 2000-2013 through the checked routes.
+
+The target normalized schema is:
 
 ```json
 {
